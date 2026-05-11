@@ -1,3 +1,3 @@
 # app-dev
 my first repository
-Add info about favorite series
+this is my first time using this app
